@@ -1,11 +1,11 @@
-# IDEAA Lab Secret Access
+# WP Secret Access
 
 A lightweight, secure utility plugin that introduces a "Secret Question" mechanism to WordPress. It allows users to unlock specific privileges (User Roles) by answering a question correctly during registration or via their profile.
 
 | | |
 |---|---|
 | **Slug** | `ial_secret_access` |
-| **Version** | 1.3.0 |
+| **Version** | 1.3.1 |
 | **Author** | [Martin Andersen](https://martinandersen.es) |
 | **Requires WP** | 5.8+ |
 | **Requires PHP** | 7.4+ |
@@ -61,6 +61,9 @@ To publish a version: bump `Version` in the plugin header and the changelog, com
 * **Compatibility:** Hooks into standard WordPress actions (`user_register`, `personal_options_update`) and WooCommerce actions (`woocommerce_save_account_details`).
 
 ## Changelog
+
+### 1.3.1
+- Renamed to WP Secret Access. The folder and slug stay `ial_secret_access`, so WordPress updates the installed plugin and keeps its settings.
 
 ### 1.3.0
 - Automatic updates from this GitHub repository's releases (plugin-update-checker), on every request so WordPress cron installs them.

@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       IDEAA Lab Secret Access
+ * Plugin Name:       WP Secret Access
  * Plugin URI:        https://github.com/martinandersen84/ial-secret-access
  * Description:       Adds a secret question to registration and profile forms. Correct answers assign a specific User Role.
- * Version:           1.3.0
+ * Version:           1.3.1
  * Author:            Martin Andersen
  * Author URI:        https://martinandersen.es
  * License:           GPL v2 or later
